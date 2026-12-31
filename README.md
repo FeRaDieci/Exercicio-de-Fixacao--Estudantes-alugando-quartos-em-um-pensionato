@@ -44,11 +44,15 @@
 
 
 - Abra o seu Prompt de Comando (CMD)
-- No canto superior direito do bloco abaixo há um botão para copiar o comando, mas recomendo que digite ele letra por letra na primeira linha do comando mas substituindo o "Caminho da pasta do projeto\PastaProjeto" pelo caminho correto que você copiou anteriormente (o nome da última pasta do caminho e do arquivo .csproj já estão corretos)
+- Abaixo, estão os comandos que são necessários para executar o programa, o caminho entre aspas do primeiro comando deve ser substituído pelo caminho que você copiou anteriormente no passo do Explorador de Arquivos (o nome da última pasta do caminho e do arquivo .csproj já estão corretos)
 - As aspas no caminho do arquivo são necessárias apenas se o caminho conter espaços
 
+O caminho da pasta que você copiou deve substituir o caminho entre aspas desse comando
 ```cmd
 cd /d "Caminho da pasta do projeto\BoardingHouseForStudents"
+```
+Esse comando você pode copiar direto
+```cmd
 dotnet run --project StudentsAndBoardingHouse.csproj
 ```
 <h2 id="routes">⌨ Entradas, saídas e funcionamentos</h2>
