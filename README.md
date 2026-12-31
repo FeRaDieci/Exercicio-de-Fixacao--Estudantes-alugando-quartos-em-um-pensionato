@@ -14,17 +14,20 @@
 <h2 id="technologies">💻 Tecnologias</h2>
 
 - Linguagem C#
-- .NET SDK 11
+- .NET SDK 10 (Suporte a longo prazo)
 - Microsoft Visual Studio 18
 
 <h2 id="started">🚀 Como utilizar</h2>
 
 <h3>Pré requisitos</h3>
 
-- Baixar o [.NET SDK 11](https://dotnet.microsoft.com/en-us/download), o pacote completo de ferramentas, compiladores e bibliotecas. Necessário para executar e rodas programas feitos em C#
-<img width="1856" height="697" alt="image" src="https://github.com/user-attachments/assets/f8849a14-7df2-475b-b258-311e7bb29db2" />
-<img width="434" height="203" alt="image" src="https://github.com/user-attachments/assets/4e009a21-9927-4c66-b17a-a9810cca9239" />
-<img width="646" height="494" alt="image" src="https://github.com/user-attachments/assets/67d9c620-2c49-4e39-80f5-e180eee435a8" />
+- Baixar o [.NET SDK 10](https://dotnet.microsoft.com/en-us/download), o pacote completo de ferramentas, compiladores e bibliotecas. Necessário para executar e rodas programas feitos em C#
+<img width="1874" height="893" alt="image" src="https://github.com/user-attachments/assets/9684f3fe-2b0a-4c9d-b805-30b3f11adc63" />
+
+<img width="459" height="169" alt="image" src="https://github.com/user-attachments/assets/a2b302f9-b7d0-435e-ac79-520c98ab42e5" />
+
+<img width="646" height="492" alt="image" src="https://github.com/user-attachments/assets/0d3e5d39-0156-4558-b09c-37e8ef514950" />
+
 
 
 - Baixar e descompactar o arquivo ZIP do repositório no botão verde Code na página do repositório
