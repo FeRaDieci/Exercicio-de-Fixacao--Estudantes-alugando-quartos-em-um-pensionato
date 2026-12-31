@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-    <b>Esse repositório é um dos três exercício de fixação do capítulo de comportamento de memória, arrays e listas do curso que estou fazendo de C# </b>
+    <b>Esse repositório é um dos três exercícios de fixação do capítulo de comportamento de memória, arrays e listas do curso que estou fazendo de C# </b>
 </p>
 
 <h2 id="technologies">💻 Tecnologias</h2>
